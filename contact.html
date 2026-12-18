@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Կապ — «Առողջություն» Բժշկական Կենտրոն</title>
+  <link rel="stylesheet" href="css.css" />
+  <link rel="stylesheet" href="catalog.css" />
+</head>
+<body data-page-title-key="pageTitleContact">
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="logo" data-i18n="logo">Առողջություն ԲԿ</a>
+      <nav aria-label="Main menu">
+        <ul class="nav-list">
+          <li><a href="index.html" data-i18n="navHome">Գլխավոր</a></li>
+          <li><a href="about.html" data-i18n="navAbout">Մեր մասին</a></li>
+          <li><a href="services.html" data-i18n="navServices">Ծառայություններ</a></li>
+          <li><a href="doctors.html" data-i18n="navDoctors">Բժիշկներ</a></li>
+          <li><a href="contact.html" aria-current="page" data-i18n="navContact">Կապ</a></li>
+        </ul>
+      </nav>
+      <div style="display: flex; gap: 0.75rem; align-items: center;">
+        <button type="button" id="langToggle" class="lang-btn">ENG</button>
+        <a href="index.html#appointment" class="btn btn-primary" data-i18n="navBook">Հերթագրվել</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="catalog-main">
+    <div class="container">
+      <div class="page-head">
+        <h1 data-i18n="contactTitle">Կապ մեզ հետ</h1>
+        <p data-i18n="contactDesc">Կապվեք մեզ հետ հարցերի, լրացուցիչ տեղեկությունների կամ կլինիկա այցելելու ուղղության վերաբերյալ։</p>
+      </div>
+
+      <section class="cards-grid" aria-label="Կոնտակտային տվյալներ և աշխատանքային ժամեր">
+        <article class="card">
+          <span class="badge" data-i18n="addrBadge">Հասցե</span>
+          <h2 data-i18n="addrTitle">Գտնվելու վայրը</h2>
+          <p data-i18n="addrText">ք. Երևան, Կենտրոն վարչական շրջան, Մաշտոցի պող․ 24</p>
+          <div class="card-footer">
+            <span class="meta" data-i18n="addrMeta">Կայանատեղի հասանելի է</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <span class="badge badge-diag" data-i18n="contactBadge">Հեռախոս և էլ․ փոստ</span>
+          <h2 data-i18n="contactTitleCard">Արագ կապ</h2>
+          <p data-i18n-html="contactBody">Հեռ․՝ +374 10 55 01 23<br />Բջջ․՝ +374 99 12 34 56<br />Էլ․ փոստ՝ info@aroghjutyun-mc.am</p>
+          <div class="card-footer">
+            <span class="meta" data-i18n="contactMeta">Զանգեր՝ Երկ–Շբթ</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <span class="badge badge-dental" data-i18n="hoursBadge">Աշխատանքային ժամեր</span>
+          <h2 data-i18n="hoursTitle">Ընդունելության ժամերը</h2>
+          <p data-i18n-html="hoursBody">Երկուշաբթի – Ուրբաթ՝ 09:00 – 19:00<br />Շաբաթ՝ 10:00 – 16:00<br />Կիրակի՝ փակ է</p>
+          <div class="card-footer">
+            <span class="meta" data-i18n="hoursMeta">Նախնական գրանցմամբ</span>
+          </div>
+        </article>
+      </section>
+
+      <section class="appointment-section" aria-label="Հետադարձ կապի ձև">
+        <h2 data-i18n="sendMsgTitle">Ուղարկել հաղորդագրություն</h2>
+        <form id="contactForm" novalidate>
+          <label for="contactName" data-i18n="lblName">Անուն, Ազգանուն</label>
+          <input type="text" id="contactName" name="contactName" required />
+
+          <label for="contactPhone" data-i18n="lblContactPhone">Հեռախոսահամար կամ էլ․ փոստ</label>
+          <input
+            type="text"
+            id="contactPhone"
+            name="contactPhone"
+            data-i18n-placeholder="contactPhonePlaceholder"
+            placeholder="+374 XX XXX XXX կամ name@mail.com"
+            required
+          />
+
+          <label for="contactMessage" data-i18n="lblMessage">Հաղորդագրություն</label>
+          <textarea id="contactMessage" name="contactMessage" rows="4" required></textarea>
+
+          <button type="submit" class="btn btn-primary" data-i18n="btnSendMsg">Ուղարկել նամակը</button>
+        </form>
+        <p id="formMessage" role="status"></p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p data-i18n="footerCopy">© 2026 «Առողջություն» Բժշկական Կենտրոն։ Բոլոր իրավունքները պաշտպանված են։</p>
+      <p>Samvel Arakelyan</p>
+    </div>
+  </footer>
+
+  <script src="contact.js"></script>
+  <script src="lang.js"></script>
+</body>
+</html>

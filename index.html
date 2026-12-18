@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>«Առողջություն» Բժշկական Կենտրոն</title>
+  <link rel="stylesheet" href="css.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="logo" data-i18n="logo">Առողջություն ԲԿ</a>
+      <nav aria-label="Main menu">
+        <ul class="nav-list">
+          <li><a href="index.html" data-i18n="navHome">Գլխավոր</a></li>
+          <li><a href="about.html" data-i18n="navAbout">Մեր մասին</a></li>
+          <li><a href="services.html" data-i18n="navServices">Ծառայություններ</a></li>
+          <li><a href="doctors.html" data-i18n="navDoctors">Բժիշկներ</a></li>
+          <li><a href="contact.html" data-i18n="navContact">Կապ</a></li>
+        </ul>
+      </nav>
+      <div style="display: flex; gap: 0.75rem; align-items: center;">
+        <button type="button" id="langToggle" class="lang-btn">ENG</button>
+        <a href="#appointment" class="btn btn-primary" data-i18n="navBook">Հերթագրվել</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1 data-i18n="heroTitle">Որակյալ բժշկական օգնություն՝ հոգատար մոտեցմամբ</h1>
+        <p data-i18n="heroDesc">Ժամանակակից ախտորոշում և փորձառու մասնագետներ մեկ հարկի տակ։</p>
+        <a href="#appointment" class="btn btn-primary" data-i18n="heroBtn">Ամրագրել այց</a>
+      </div>
+    </section>
+
+    <section id="appointment" class="appointment-section">
+      <div class="container">
+        <h2 data-i18n="apptTitle">Առցանց հերթագրում</h2>
+        <form id="appointmentForm">
+          <label for="patientName" data-i18n="lblName">Անուն, Ազգանուն</label>
+          <input type="text" id="patientName" name="patientName" required />
+
+          <label for="phone" data-i18n="lblPhone">Հեռախոսահամար</label>
+          <input type="tel" id="phone" name="phone" placeholder="+374 XX XXX XXX" required />
+
+          <label for="department" data-i18n="lblDept">Բաժանմունք</label>
+          <select id="department" name="department" required>
+            <option value="" data-i18n="optSelect">Ընտրեք բաժանմունքը</option>
+            <option value="Թերապիա" data-i18n="optTherapy">Թերապիա</option>
+            <option value="Սրտաբանություն" data-i18n="optCardio">Սրտաբանություն</option>
+            <option value="Ատամնաբուժություն" data-i18n="optDental">Ատամնաբուժություն</option>
+          </select>
+
+          <label for="visitDate" data-i18n="lblDate">Նախընտրելի օր</label>
+          <input type="date" id="visitDate" name="visitDate" required />
+
+          <button type="submit" class="btn btn-primary" data-i18n="btnSubmit">Ուղարկել հայտը</button>
+        </form>
+        <p id="formMessage" role="status"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p data-i18n="footerCopy">© 2026 «Առողջություն» Բժշկական Կենտրոն։ Բոլոր իրավունքները պաշտպանված են։</p>
+      <p>Samvel Arakelyan</p>
+    </div>
+  </footer>
+
+  <script src="ujs.js"></script>
+  <script src="lang.js"></script>
+</body>
+</html>
